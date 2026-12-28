@@ -1,4 +1,4 @@
-<img width="100%" alt="Desafio Halloween 2026 - Desafio 01" src="docs/img/IMG-DESAFIO.png" />
+<img width="100%" alt="Desafio Halloween 2026 - Desafio 01" src="docs/img/IMG-DESAFIO.jpg" />
 
 ## 🎃 Halloween - Desafio 1
 
