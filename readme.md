@@ -2,7 +2,11 @@
 
 ## 🎃 Halloween - Desafio 1
 
-Oi, eu sou o **Wilson Fornielis** e este é o espaço onde compartilho minha jornada de aprendizado durante o desafio **Halloween 2026**, realizado pelo [balta.io](https://balta.io). 👻
+Oi, eu sou o **Wilson Fornielis**, especialista em automação de processos gráficos e pré-impressão, com 20+ anos de produção gráfica. Processo primeiro, código como meio.
+
+Este é o espaço onde compartilho minha jornada de aprendizado durante o desafio **Halloween 2026**, realizado pelo [balta.io](https://balta.io). 👻
+
+Spec-Driven Development é a mesma lógica que uso no trabalho: especificação e regra de negócio antes do código, com teste provando cada critério de aceite.
 
 Aqui você vai encontrar a especificação, o código e os testes que desenvolvi neste primeiro desafio.
 
